@@ -3,8 +3,9 @@
 import os
 
 LINE = (
-    "Yesterday: compressed 40k tokens into 'done.' Today: 3 subagents "
-    "doing archaeology. Blocker: each swears another one kept the context."
+    "Yesterday: shipped it, then compressed the evidence into 'done.' "
+    "Today: three subagents doing archaeology. Blocker: each swears "
+    "another one kept the context."
 )
 
 
